@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1B2A44">
+    <meta name="keywords" content="mã theo dõi, phân loại đơn, tiếp công dân trực tuyến, hệ thống hai chiều, AI, an toàn dữ liệu, đo hiệu quả, đơn thư, cấp xã, Pháp Dẫn" />
+    <meta name="description" content="Kênh tiếp nhận hai chiều có mã theo dõi chỉ tạo niềm tin khi đơn được phân loại đúng ngay từ đầu vào, AI hỗ trợ cán bộ cấp xã trong ranh giới an toàn rõ ràng, và hiệu quả được đo bằng giờ công, hồ sơ, người được phục vụ cùng tỉ lệ phản hồi đúng hạn." />
+    <title>Có mã theo dõi chưa đủ: đơn phải được phân loại đúng, AI phải trong ranh giới, hiệu quả phải đo được</title>
+<link rel="stylesheet" href="/assets/css/khung.css">
+<link rel="canonical" href="https://phapdan.vn/bai-viet/ma-theo-doi-phan-loai-dung-ai-an-toan-do-hieu-qua-that/">
+<meta property="og:title" content="Có mã theo dõi chưa đủ: đơn phải được phân loại đúng, AI phải trong ranh giới, hiệu quả phải đo được">
+<meta property="og:description" content="Kênh tiếp nhận hai chiều có mã theo dõi chỉ tạo niềm tin khi đơn được phân loại đúng ngay từ đầu vào, AI hỗ trợ cán bộ cấp xã trong ranh giới an toàn rõ ràng, và hiệu quả được đo bằng giờ công, hồ sơ, người được phục vụ cùng tỉ lệ phản hồi đúng hạn.">
+<meta property="og:url" content="https://phapdan.vn/bai-viet/ma-theo-doi-phan-loai-dung-ai-an-toan-do-hieu-qua-that/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="og:image" content="https://phapdan.vn/assets/img/bai-viet/ma-theo-doi-bia.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hình minh họa: điện thoại hiển thị mã theo dõi đơn, phễu phân loại đầu vào chia đơn thành ba nhóm, và biểu tượng AI gợi ý, cán bộ duyệt và chịu trách nhiệm.">
+<meta name="twitter:card" content="summary_large_image">
+    <style>
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-vietnamese-400-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-vietnamese-500-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-vietnamese-600-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-vietnamese-700-normal.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/be-vietnam-pro-latin-700-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Serif';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/noto-serif-400-normal-vietnamese.woff2') format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Noto Serif';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/noto-serif-400-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+      :root {
+        color-scheme: light dark;
+        --navy: #1b2a44;
+        --navy-deep: #121d31;
+        --gold: #c9a227;
+        --gold-soft: #a9861d;
+        --bg: #f6f5f1;
+        --surface: #ffffff;
+        --surface-2: #efede6;
+        --ink: #1c2330;
+        --ink-2: #455064;
+        --ink-3: #6d7688;
+        --line: #ddd8cc;
+        --line-strong: #c6bfa9;
+        --good: #2e6b4f;
+        --warn: #9a6a12;
+        --bad: #a03d2a;
+        --chip-bg: #eceadf;
+        --hero-bg: #1b2a44;
+        --hero-ink: #f2eee1;
+        --hero-ink-2: #c3cbdd;
+        --shadow: 0 1px 2px rgba(27, 42, 68, .06), 0 8px 28px rgba(27, 42, 68, .07);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1420;
+          --surface: #16202f;
+          --surface-2: #1b2839;
+          --ink: #e9e6da;
+          --ink-2: #b7bdca;
+          --ink-3: #8d96a8;
+          --line: #2b3a4f;
+          --line-strong: #3d5069;
+          --good: #6fc49b;
+          --warn: #e0b558;
+          --bad: #e08a76;
+          --chip-bg: #223048;
+          --hero-bg: #0a111d;
+          --hero-ink: #f2eee1;
+          --hero-ink-2: #aeb8cc;
+          --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 28px rgba(0,0,0,.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Be Vietnam Pro", system-ui, sans-serif;
+        font-size: 16.5px;
+        line-height: 1.72;
+        -webkit-font-smoothing: antialiased;
+      }
+      ::selection { background: var(--gold); color: #141414; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--hero-bg);
+        color: var(--hero-ink);
+        padding: 64px 20px 56px;
+        border-bottom: 4px solid var(--gold);
+      }
+      .hero-inner { max-width: 920px; margin: 0 auto; }
+      .hero .brandline {
+        font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+        color: var(--gold); margin: 0 0 22px;
+      }
+      .hero h1 {
+        font-family: "Noto Serif", Georgia, serif;
+        font-weight: 600; font-size: clamp(30px, 5.4vw, 46px);
+        line-height: 1.18; margin: 0 0 20px; letter-spacing: -.01em;
+      }
+      .hero .lede { font-size: clamp(16.5px, 2.4vw, 19px); color: var(--hero-ink-2); line-height: 1.65; margin: 0 0 30px; max-width: 760px; }
+      .hero .lede strong { color: var(--hero-ink); }
+      .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .hero-stat {
+        border: 1px solid rgba(201,162,39,.45); border-radius: 10px; padding: 16px 18px;
+        background: rgba(255,255,255,.03);
+      }
+      .hero-stat .num { font-family: "Noto Serif", serif; font-size: clamp(24px, 3.6vw, 34px); font-weight: 700; color: #fff; line-height: 1.1; }
+      .hero-stat .num .arr { color: var(--gold); }
+      .hero-stat .cap { font-size: 13px; color: var(--hero-ink-2); line-height: 1.5; margin-top: 6px; }
+      .hero .meta { margin: 26px 0 0; font-size: 13px; color: var(--hero-ink-2); }
+      .hero .meta a { color: var(--gold); }
+      @media (max-width: 640px) { .hero-stats { grid-template-columns: 1fr; } .hero { padding: 44px 18px 40px; } }
+
+      /* ---------- Nav ---------- */
+      .toc {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--surface); border-bottom: 1px solid var(--line);
+      }
+      .toc-inner { max-width: 920px; margin: 0 auto; padding: 0 20px; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+      .toc-inner::-webkit-scrollbar { display: none; }
+      .toc a {
+        white-space: nowrap; font-size: 13.5px; font-weight: 600; color: var(--ink-2);
+        text-decoration: none; padding: 12px 10px; border-bottom: 2px solid transparent;
+      }
+      .toc a:hover { color: var(--ink); border-bottom-color: var(--gold); }
+
+      /* ---------- Layout ---------- */
+      main { max-width: 920px; margin: 0 auto; padding: 0 20px 80px; }
+      section { padding-top: 58px; scroll-margin-top: 58px; }
+      @media (max-width: 640px) {
+        /* Mục lục xuống hàng thay vì cuộn ngang: mọi mục đều thấy và bấm được trên điện thoại */
+        .toc-inner { flex-wrap: wrap; overflow-x: visible; row-gap: 0; }
+        .toc a { padding: 9px 8px; }
+        section { scroll-margin-top: 104px; }
+      }
+      .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+      .sec-num {
+        font-family: "Noto Serif", serif; font-size: 15px; font-weight: 700; color: var(--gold-soft);
+        border: 1.5px solid var(--gold); border-radius: 999px; width: 34px; height: 34px;
+        display: inline-flex; align-items: center; justify-content: center; flex: none; transform: translateY(6px);
+      }
+      h2 {
+        font-family: "Noto Serif", Georgia, serif; font-weight: 600;
+        font-size: clamp(24px, 4vw, 32px); line-height: 1.25; margin: 0; letter-spacing: -.01em;
+      }
+      h3 { font-size: 18.5px; font-weight: 700; margin: 34px 0 8px; line-height: 1.4; }
+      h4 { font-size: 16px; font-weight: 700; margin: 22px 0 6px; }
+      p { margin: 0 0 14px; }
+      .sec-intro { color: var(--ink-2); font-size: 17px; margin-bottom: 20px; }
+      ul, ol { margin: 0 0 16px; padding-left: 22px; }
+      li { margin-bottom: 7px; }
+      li::marker { color: var(--gold-soft); font-weight: 700; }
+      a { color: var(--gold-soft); text-underline-offset: 3px; }
+      @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+      strong { font-weight: 700; }
+      .small { font-size: 13.5px; color: var(--ink-3); line-height: 1.6; }
+
+      /* ---------- Components ---------- */
+      .thesis {
+        background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gold);
+        border-radius: 12px; padding: 26px 28px; box-shadow: var(--shadow); margin: 22px 0;
+      }
+      .thesis p:last-child { margin-bottom: 0; }
+      .thesis .big {
+        font-family: "Noto Serif", serif; font-size: clamp(19px, 3vw, 23px); line-height: 1.5; font-weight: 500; margin-bottom: 14px;
+      }
+      .split3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+      .split3 .cell { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .split3 .cell .k { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 8px; }
+      .split3 .cell p { font-size: 15px; margin: 0; line-height: 1.6; }
+      @media (max-width: 720px) { .split3 { grid-template-columns: 1fr; } }
+
+      .chip {
+        display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .03em;
+        padding: 2px 9px; border-radius: 999px; background: var(--chip-bg); color: var(--ink-2);
+        vertical-align: 2px; margin-right: 6px;
+      }
+      .chip.verified { background: rgba(46,107,79,.14); color: var(--good); }
+      .chip.reported { background: rgba(154,106,18,.14); color: var(--warn); }
+      .chip.opinion { background: rgba(160,61,42,.12); color: var(--bad); }
+      .caveat {
+        border: 1px dashed var(--line-strong); border-radius: 10px; padding: 14px 18px;
+        font-size: 14.5px; color: var(--ink-2); background: var(--surface-2); margin: 16px 0;
+      }
+      .caveat strong { color: var(--ink); }
+      blockquote {
+        margin: 20px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--gold);
+        font-family: "Noto Serif", serif; font-style: italic; font-size: 18px; line-height: 1.6; color: var(--ink);
+      }
+      blockquote .attrib { display: block; font-family: "Be Vietnam Pro", sans-serif; font-style: normal; font-size: 13px; color: var(--ink-3); margin-top: 8px; }
+
+      .tablewrap { overflow-x: auto; margin: 18px 0 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); }
+      table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 620px; }
+      th { text-align: left; font-size: 12.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); background: var(--surface-2); padding: 12px 16px; border-bottom: 1px solid var(--line); }
+      td { padding: 13px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.55; }
+      tr:last-child td { border-bottom: none; }
+      td .num { font-family: "Noto Serif", serif; font-weight: 700; font-size: 16px; white-space: nowrap; }
+      @media (max-width: 640px) {
+        .tablewrap { border: none; box-shadow: none; background: transparent; overflow: visible; }
+        table { min-width: 0; }
+        table, tbody, tr, td { display: block; width: 100%; }
+        thead { display: none; }
+        tr { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px 4px; margin-bottom: 12px; box-shadow: var(--shadow); }
+        td { border-bottom: none; padding: 7px 16px; }
+        td::before { content: attr(data-th); display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+      }
+
+      .chart-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px 26px; box-shadow: var(--shadow); margin: 20px 0; }
+      .chart-card h4 { margin-top: 0; }
+      .chart-card .src { font-size: 12.5px; color: var(--ink-3); margin-top: 12px; }
+      .bar-row { display: grid; grid-template-columns: 190px 1fr 52px; align-items: center; gap: 12px; margin: 10px 0; font-size: 14px; }
+      .bar-track { background: var(--surface-2); border-radius: 6px; height: 22px; overflow: hidden; }
+      .bar-fill { height: 100%; border-radius: 6px; background: var(--navy); }
+      .bar-fill.gold { background: var(--gold); }
+      .bar-fill.bad { background: var(--bad); }
+      .bar-val { font-family: "Noto Serif", serif; font-weight: 700; text-align: right; }
+      @media (prefers-color-scheme: dark) { .bar-fill { background: #7e97c4; } .bar-fill.gold { background: var(--gold); } .bar-fill.bad { background: #c96a55; } }
+      @media (max-width: 560px) { .bar-row { grid-template-columns: 118px 1fr 46px; gap: 8px; font-size: 13px; } }
+
+      .statgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 20px 0; }
+      .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow); }
+      .stat .v { font-family: "Noto Serif", serif; font-size: 27px; font-weight: 700; line-height: 1.15; }
+      .stat .v .to { color: var(--bad); }
+      .stat .d { font-size: 14px; color: var(--ink-2); margin-top: 6px; line-height: 1.55; }
+      @media (max-width: 640px) { .statgrid { grid-template-columns: 1fr; } }
+
+      .role-card { background: var(--navy); color: #eef0f5; border-radius: 14px; padding: 28px 30px; margin: 22px 0; }
+      @media (prefers-color-scheme: dark) { .role-card { background: #0a111d; border: 1px solid var(--line); } }
+      .role-card h3 { color: #fff; margin-top: 0; font-family: "Noto Serif", serif; font-size: 22px; }
+      .role-card .sub { color: #c3cbdd; font-size: 14.5px; margin-bottom: 18px; }
+      .role-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .role-cols h5 { margin: 0 0 8px; font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+      .role-cols ul { padding-left: 18px; margin: 0; font-size: 14.5px; }
+      .role-cols li { margin-bottom: 6px; }
+      .role-cols li::marker { color: var(--gold); }
+      @media (max-width: 720px) { .role-cols { grid-template-columns: 1fr; } }
+
+      .steps { counter-reset: step; margin: 20px 0; }
+      .step { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+      .step:last-child { border-bottom: none; }
+      .step .n {
+        counter-increment: step; flex: none; width: 38px; height: 38px; border-radius: 50%;
+        background: var(--navy); color: #fff; font-family: "Noto Serif", serif; font-weight: 700;
+        display: flex; align-items: center; justify-content: center; font-size: 17px; margin-top: 2px;
+      }
+      @media (prefers-color-scheme: dark) { .step .n { background: var(--gold); color: #141414; } }
+      .step h4 { margin: 2px 0 4px; }
+      .step p { font-size: 15px; color: var(--ink-2); margin: 0; }
+
+      /* ---------- Planner ---------- */
+      .planner { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); padding: 26px 28px; margin: 22px 0; }
+      .planner h3 { margin-top: 0; }
+      .planner .ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 16px 0 6px; }
+      .planner label { font-weight: 600; font-size: 15px; }
+      .planner input[type="range"] { flex: 1 1 220px; accent-color: var(--gold-soft); height: 28px; }
+      .planner .hours-out { font-family: "Noto Serif", serif; font-size: 26px; font-weight: 700; min-width: 128px; }
+      .alloc-row { display: grid; grid-template-columns: 200px 1fr 128px; gap: 12px; align-items: center; margin: 12px 0; font-size: 14.5px; }
+      .alloc-row .a-name { font-weight: 600; }
+      .alloc-row .a-name span { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-3); }
+      .alloc-row .a-val { text-align: right; font-family: "Noto Serif", serif; font-weight: 700; line-height: 1.35; }
+      .alloc-row .a-val span { display: block; font-family: "Be Vietnam Pro", sans-serif; font-weight: 500; font-size: 12.5px; color: var(--ink-3); }
+      @media (max-width: 560px) { .alloc-row { grid-template-columns: 1fr 108px; } .alloc-row .bar-track { display: none; } }
+
+      /* ---------- Audience tabs ---------- */
+      .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 0; }
+      .tabs button {
+        font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer;
+        padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--line-strong);
+        background: var(--surface); color: var(--ink-2);
+      }
+      .tabs button[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+      @media (prefers-color-scheme: dark) { .tabs button[aria-selected="true"] { background: var(--gold); border-color: var(--gold); color: #141414; } }
+      .tab-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; margin-top: 14px; box-shadow: var(--shadow); }
+      .tab-panel[hidden] { display: none; }
+      .tab-panel p:last-child { margin-bottom: 0; }
+
+      .openq { background: var(--surface-2); border-radius: 12px; padding: 22px 26px; margin: 20px 0; }
+      .openq ol { margin-bottom: 0; }
+      .sources { font-size: 14px; color: var(--ink-2); }
+      .sources h4 { color: var(--ink); }
+      .sources li { margin-bottom: 5px; word-break: break-word; }
+      footer { border-top: 1px solid var(--line); margin-top: 60px; padding-top: 22px; font-size: 13.5px; color: var(--ink-3); }
+      .guarantee {
+        border: 2px solid var(--gold); border-radius: 12px; padding: 22px 26px; margin: 20px 0;
+        font-family: "Noto Serif", serif; font-size: clamp(17px, 2.6vw, 20px); line-height: 1.6; background: var(--surface);
+      }
+      .guarantee .who { display: block; font-family: "Be Vietnam Pro", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 10px; }
+    </style>
+<style>.art p{max-width:68ch} .art-meta{font-size:13px;color:var(--hero-ink-2);margin:22px 0 0} .art .intro p{font-size:18px}</style>
+  <style>.cover{margin:28px auto 0;max-width:820px;padding:0 20px}.cover img{width:100%;height:auto;border-radius:14px;display:block}.cover figcaption{font-size:13px;color:#5b6475;margin-top:8px}.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:28px 0 0}.tags li{font-size:13px;border:1px solid #d9d4c5;border-radius:999px;padding:4px 12px;color:#1B2A44;background:#fff}</style>
+  </head>
+  <body>
+    <!-- khung:dau -->
+<div class="pd-khung">
+<header class="site-head">
+<div class="wrap site-head__in">
+<a class="brand" href="/" aria-label="Pháp Dẫn (LegalFlow), về trang chủ">
+<picture><source srcset="/assets/logo-phap-dan-bieu-tuong-nen-toi.svg" media="(prefers-color-scheme: dark)"><img src="/assets/logo-phap-dan-bieu-tuong.svg" width="56" height="56" alt=""></picture>
+<span class="brand__name">Pháp Dẫn</span><span class="brand__sub">(LegalFlow)</span>
+</a>
+<nav class="nav" aria-label="Điều hướng chính">
+<a href="/#mot-ho-so">Một lá đơn</a>
+<a href="/#thu-dem-han">Thử đếm hạn</a>
+<a href="/#khoa-trich-dan">Khóa trích dẫn</a>
+<a href="/#chuc-nang">Chức năng</a>
+<a href="/minh-bach.html">Minh bạch</a>
+<a href="/bai-viet/" aria-current="page">Bài viết</a>
+</nav>
+<details class="mnav"><summary>Mục lục</summary>
+<nav aria-label="Mục lục trên điện thoại">
+<a href="/#mot-ho-so">Một lá đơn</a>
+<a href="/#thu-dem-han">Thử đếm hạn</a>
+<a href="/#khoa-trich-dan">Khóa trích dẫn</a>
+<a href="/#chuc-nang">Chức năng</a>
+<a href="/minh-bach.html">Minh bạch</a>
+<a href="/bai-viet/" aria-current="page">Bài viết</a>
+<a href="/chinh-sach-du-lieu.html">Chính sách dữ liệu</a>
+<a href="/lien-he.html">Liên hệ</a>
+</nav></details>
+<a class="btn btn--primary btn--sm" href="/lien-he.html">Liên hệ</a>
+</div>
+</header>
+</div>
+<!-- /khung:dau -->
+<header class="hero">
+      <div class="hero-inner">
+        <p class="brandline">Pháp Dẫn (LegalFlow) · Bài viết quan điểm</p>
+        <h1>Có mã theo dõi chưa đủ: đơn phải được phân loại đúng, AI phải trong ranh giới, hiệu quả phải đo được</h1>
+        <p class="lede">Người gửi đơn, gửi phản ánh thường chỉ hỏi ba câu rất giản dị: đơn của tôi đã tới đúng cơ quan chưa, ai đang xử lý, bao giờ có trả lời?</p>
+        <p class="art-meta">Đăng ngày 30/12/2026</p>
+      </div>
+    </header>
+    <figure class="cover"><img src="/assets/img/bai-viet/ma-theo-doi-bia.png" width="1200" height="630" alt="Hình minh họa: điện thoại hiển thị mã theo dõi đơn, phễu phân loại đầu vào chia đơn thành ba nhóm, và biểu tượng AI gợi ý, cán bộ duyệt và chịu trách nhiệm." loading="eager"><figcaption>Hình minh họa (đồ họa, không phải ảnh chụp thật): mã theo dõi, phân loại đầu vào đúng, AI gợi ý và cán bộ duyệt.</figcaption></figure>
+    <main class="art">
+      <section class="intro" style="padding-top:34px">
+<p>Cuối tháng 12/2026, câu hỏi ấy được trả lời dần ở nhiều cấp: tiếp công dân trực tuyến thành hình thức chính thức, một phường ở Hà Nội thử nghiệm quy trình bảy bước có cấp mã vụ việc, và một đề án cấp quốc gia yêu cầu người dân được biết cơ quan chịu trách nhiệm, mã theo dõi và trạng thái xử lý. Nhưng số liệu tổng kết cùng thời điểm cũng cho thấy một sự thật khó hơn: tại một bộ ở Trung ương, khoảng hai phần ba số đơn gửi đến không đủ điều kiện xử lý. <strong>Mã theo dõi giúp người dân nhìn thấy lá đơn của mình; nó không tự làm lá đơn đi đúng đường.</strong></p>
+<p>Bài viết đi theo một trục duy nhất cho thực tiễn cấp xã, phường:</p>
+<ol>
+<li>Kênh tiếp nhận hai chiều phải có mã theo dõi và trạng thái.</li>
+<li>Giá trị của kênh ấy phụ thuộc vào phân loại đầu vào: đúng loại đơn, đúng thẩm quyền, đủ điều kiện.</li>
+<li>Trí tuệ nhân tạo (AI) có thể hỗ trợ cán bộ ở khâu phân loại, soạn thảo và theo dõi, nhưng chỉ trong ranh giới việc được làm, việc không được làm và người phê duyệt rõ ràng.</li>
+<li>Hiệu quả không đo bằng khẩu hiệu số hóa, mà bằng giờ công tiết kiệm được, hồ sơ xử lý đúng hạn, người được chạm tới và chất lượng nội dung trả lời.</li>
+</ol>
+
+      </section>
+<section id="muc-1">
+<div class="sec-head"><span class="sec-num">1</span><h2>Kênh hai chiều có mã theo dõi: từ hình thức chính thức đến thử nghiệm ở cấp phường</h2></div>
+<p><strong>Tiếp trực tuyến là hình thức chính thức.</strong> Trang phổ biến, giáo dục pháp luật tỉnh Lào Cai giới thiệu quy định mới của Luật số 136/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiếp công dân, Luật Khiếu nại và Luật Tố cáo, có hiệu lực từ 01/7/2026. Điểm mới nổi bật được nêu là bổ sung Điều 3a về hình thức tiếp công dân, theo đó cơ quan, tổ chức tiếp công dân theo hai hình thức: trực tiếp và trực tuyến. Bài giới thiệu cũng nhắc việc sửa đổi Điều 15 về tiếp công dân ở cấp xã, phường, đặc khu trong mô hình chính quyền địa phương hai cấp. Đây là tài liệu phổ biến pháp luật; khi áp dụng vào vụ việc cụ thể vẫn cần đối chiếu văn bản luật gốc và văn bản hướng dẫn. Nhưng hướng đi đã rõ: tiếp trực tuyến là hình thức chính thức phải tổ chức bài bản, không phải một hộp thư mở ra cho có.</p>
+<p><strong>Phường Ba Đình, Hà Nội, thử nghiệm quy trình bảy bước.</strong> Phường ra mắt mô hình Tiếp công dân trực tuyến lúc 08 giờ ngày 29/12/2026 tại Phòng Tiếp công dân, trụ sở UBND phường. Người dân đăng ký lịch tiếp qua Zalo hoặc nền tảng iHĐND và chọn địa điểm phù hợp để tham gia trực tuyến. Quy trình gồm bảy bước:</p>
+<ol>
+<li>Đăng ký.</li>
+<li>Xác nhận nhân thân.</li>
+<li>Tiếp nhận, phân loại và cấp mã vụ việc.</li>
+<li>Thông báo lịch tiếp.</li>
+<li>Tổ chức buổi tiếp trực tuyến.</li>
+<li>Lập biên bản điện tử.</li>
+<li>Thông tin kết quả, kèm tiếp nhận phản hồi mức độ hài lòng.</li>
+</ol>
+<p>Lịch tiếp định kỳ vào thứ Tư tuần thứ hai hằng tháng, thông báo trước 5 ngày kèm hướng dẫn kết nối; mô hình dự kiến vận hành thử nghiệm từ tháng 01 đến tháng 03/2027. <strong>Đây là mô hình đang thử nghiệm, chưa phải kết quả đã được đánh giá.</strong></p>
+<p><strong>Ít bước cho dân, đủ bước cho cơ quan.</strong> Một video hướng dẫn dùng ứng dụng iHanoi để phản ánh vấn đề đô thị cho thấy mặt còn lại của thiết kế kênh: với người dân, quy trình chỉ nên có ba bước là mở ứng dụng, chụp ảnh và gửi phản ánh, rồi theo dõi kết quả. Video chỉ mang tính hướng dẫn sử dụng, chưa đưa số liệu tỉ lệ xử lý đúng hạn hay mức hài lòng, nên chưa phải bằng chứng hiệu quả. Bài học nằm ở nguyên tắc thiết kế: hệ thống tốt là hệ thống giấu được sự phức tạp phía sau một trải nghiệm đơn giản, chứ không cắt bỏ xác nhận nhân thân, phân loại, cấp mã và lập biên bản để trông đơn giản.</p>
+<p><strong>Cấp quốc gia: Quyết định 2616/QĐ-TTg.</strong> Báo Chính phủ ngày 29/12 đưa tin Phó Thủ tướng ký Quyết định số 2616/QĐ-TTg ngày 28/12/2026 phê duyệt Đề án thiết lập và vận hành hiệu quả hệ thống thông tin hai chiều giữa Nhà nước và người dân thông qua các nền tảng số. Theo bài báo, hệ thống phải bảo đảm người dân:</p>
+<ul>
+<li>Gửi được ý kiến, phản ánh, kiến nghị bằng phương thức phù hợp.</li>
+<li>Được cung cấp thông tin về cơ quan có trách nhiệm tiếp nhận, giải quyết, mã theo dõi và trạng thái xử lý đối với các ý kiến đủ điều kiện tiếp nhận.</li>
+<li>Nhận phản hồi rõ ràng, có căn cứ, đúng thẩm quyền, đúng thời hạn theo quy định pháp luật.</li>
+</ul>
+<p>Lộ trình gồm: năm 2027 hoàn thiện điều kiện kỹ thuật, quy trình nghiệp vụ và thí điểm tại một số địa phương; năm 2028 phấn đấu địa phương thí điểm đạt tỉ lệ phản hồi đúng hạn từ 90% trở lên; đến năm 2030 cơ bản hoàn thành kết nối, chia sẻ dữ liệu phản ánh, kiến nghị theo chuẩn thống nhất, với chỉ tiêu phản hồi đúng hạn từ 90% trở lên theo lộ trình. Đề án nhấn mạnh kế thừa nền tảng hiện có, không phát triển thêm ứng dụng trùng lặp, và bảo vệ dữ liệu cá nhân ngay từ khâu thiết kế, có phân quyền, nhật ký truy cập và giám sát an ninh mạng.</p>
+<p><strong>Cần phân biệt rõ trạng thái của từng mảnh ghép.</strong> Tiếp trực tuyến là hình thức đã được luật ghi nhận theo tài liệu phổ biến pháp luật nêu trên. Mô hình Ba Đình mới bắt đầu thử nghiệm ba tháng đầu năm 2027, còn phải kiểm chứng cách xác nhận nhân thân, giá trị pháp lý của biên bản điện tử và tỉ lệ người dân thật sự dùng kênh trực tuyến, nhất là người cao tuổi. Đề án hai chiều là quyết định phê duyệt kèm lộ trình thí điểm, chưa phải hệ thống đã vận hành toàn quốc. Trên mạng xã hội, thông tin về quyết định thu hút bình luận vừa hy vọng vừa dè dặt: có người nói trường hợp của mình đã chờ hai năm, người khác nói "nói thì dễ, làm mới khó". Đó là ý kiến của một bộ phận người dùng mạng, không đại diện cho toàn xã hội, nhưng nhắc đúng điều cốt lõi: người dân không thiếu kênh gửi, người dân thiếu sự chắc chắn rằng gửi rồi sẽ có hồi âm đúng hạn.</p>
+<p><strong>Chuẩn bị trước buổi tiếp.</strong> Chất lượng buổi tiếp còn phụ thuộc khâu chuẩn bị, dù trực tuyến hay trực tiếp. UBND TP.HCM vừa ban hành quy chế tiếp công dân của lãnh đạo UBND thành phố. Theo Tuổi Trẻ sáng 29/12, hồ sơ, nội dung vụ việc và báo cáo phải được chuẩn bị, trình lãnh đạo ít nhất 5 ngày trước buổi tiếp, với sự phối hợp của UBND cấp xã nơi phát sinh vụ việc, và sau buổi tiếp có thông báo truyền đạt kết luận. Mốc 5 ngày nghe hành chính, nhưng là điều kiện để buổi tiếp không biến thành buổi nghe trình bày lần đầu: lãnh đạo nắm hồ sơ trước mới hỏi đúng chỗ vướng, giao đúng đầu mối và ấn định được thời hạn. Điều cần theo dõi là thông báo kết luận có ghi rõ thời hạn thực hiện và đầu mối chịu trách nhiệm hay không.</p>
+</section>
+<section id="muc-2">
+<div class="sec-head"><span class="sec-num">2</span><h2>Mã theo dõi chỉ có giá trị khi phân loại đầu vào đúng</h2></div>
+<p><strong>Bộ Nội vụ: hai phần ba số đơn không vào được quy trình giải quyết.</strong> Báo cáo kết quả công tác tiếp công dân, giải quyết khiếu nại, tố cáo năm 2026 của Bộ Nội vụ, được Báo Thanh tra dẫn lại, ghi nhận Bộ tiếp 1.504 lượt công dân với 1.601 người, 1.429 vụ việc và 23 đoàn đông người gồm 143 người. Tổng số đơn đã tiếp nhận và xử lý là 4.046 đơn:</p>
+<ul>
+<li>1.348 đơn đủ điều kiện xử lý, trong đó 520 đơn và 151 vụ việc thuộc thẩm quyền;</li>
+<li>828 đơn không thuộc thẩm quyền, đã được hướng dẫn hoặc chuyển đến cơ quan có thẩm quyền;</li>
+<li>2.698 đơn không đủ điều kiện xử lý, phải lưu.</li>
+</ul>
+<p>Khoảng hai phần ba tổng số đơn gửi tới Bộ vì vậy không đi vào được quy trình giải quyết nội dung. Nội dung đơn chủ yếu liên quan người có công, lao động, bảo hiểm xã hội, thi đua khen thưởng thành tích kháng chiến và chế độ, chính sách đối với cán bộ, công chức, viên chức trong quá trình sắp xếp bộ máy; lượng đơn không thuộc thẩm quyền chủ yếu về đất đai, nhà ở và bảo trợ xã hội. Đây là số liệu của riêng Bộ Nội vụ năm 2026, không suy rộng thành tỉ lệ toàn quốc khi chưa có số liệu tổng hợp của cơ quan có thẩm quyền.</p>
+<p><strong>Phân loại không phải việc đóng dấu.</strong> Mỗi đơn không đủ điều kiện là một lần người dân viết đơn, gửi đi, chờ đợi rồi nhận kết quả lưu đơn hoặc hướng dẫn sang nơi khác. Nếu ngay từ điểm tiếp nhận đầu tiên, thường là cấp xã, phường, người dân được hướng dẫn đúng cơ quan có thẩm quyền, đúng loại đơn và đủ điều kiện hình thức, lượng đơn đi vòng sẽ giảm đáng kể. Phân loại ở đây nghĩa là: phân biệt kiến nghị, phản ánh với khiếu nại, tố cáo vì thẩm quyền và thời hạn khác nhau; kiểm tra điều kiện hình thức; và khi chuyển đơn không thuộc thẩm quyền thì kèm hướng dẫn cụ thể, không chỉ trả lại. Mã theo dõi gắn vào một lá đơn phân loại sai chỉ giúp người dân theo dõi nhanh hơn một hành trình sai đường.</p>
+<p><strong>Các bộ số liệu địa phương: đếm đúng quan trọng không kém.</strong></p>
+<ul>
+<li><strong>Xã Pu Sam Cáp, Lai Châu.</strong> Trong năm 2026 xã tiếp 20 lượt công dân, tiếp nhận 18 đơn phản ánh, kiến nghị (13 đơn đất đai, 3 đơn chế độ, chính sách, 2 đơn dân sự), đã giải quyết 17 đơn. Điều đáng học không chỉ là tỉ lệ 17 trên 18, mà là quy trình phía sau một vụ việc đất đai cụ thể: kiểm tra thực địa cùng trưởng bản, hộ liền kề, đối chiếu bản đồ, hồ sơ với thực tế, rồi sau 30 ngày xác minh trao đổi, giải thích kết quả trực tiếp với người kiến nghị. Đó là phần việc con người không thể cắt bỏ; hệ thống số chỉ nên hỗ trợ theo dõi hạn, lưu hồ sơ xác minh và nhắc việc. Phạm vi con số này là một xã, một năm, theo nguồn báo địa phương, không phải mặt bằng chung.</li>
+<li><strong>Vĩnh Long.</strong> Tỉnh tiếp 4.411 lượt công dân với 5.182 người, xử lý 6.484 trên 6.529 đơn, chủ yếu về đất đai, hành chính, chế độ, chính sách. Cơ quan có thẩm quyền ban hành 59 quyết định giải quyết khiếu nại, 14 kết luận nội dung tố cáo và giải quyết 2.977 trên 3.258 đơn kiến nghị, phản ánh thuộc thẩm quyền.</li>
+<li><strong>Điện Biên.</strong> Tỉnh tiếp 1.500 lượt công dân với 1.699 người, tiếp nhận 2.056 đơn với tỉ lệ xử lý 99,61%, giải quyết 112 trên 133 vụ khiếu nại và 33 trên 34 vụ tố cáo, còn tồn 21 vụ khiếu nại và 1 vụ tố cáo chưa giải quyết xong trong năm.</li>
+</ul>
+<p>Ba con số của Vĩnh Long và Điện Biên thuộc ba tầng khác nhau: lượt tiếp, đơn đã qua xử lý thủ tục, vụ việc thuộc thẩm quyền đã có quyết định. Gộp thành một tỉ lệ duy nhất sẽ làm mất thông tin. Tỉ lệ xử lý đơn cao cũng không tự nó nói lên thời gian chờ, tỉ lệ tái khiếu nại hay mức hài lòng; các báo cáo tổng kết ít nêu những chỉ số đó và người đọc không nên suy ra.</p>
+<p><strong>Chất lượng nội dung trả lời.</strong> Thường trực HĐND tỉnh Nghệ An trong tháng 12/2026 tiếp nhận, xử lý 19 trên 19 đơn, đồng thời yêu cầu giám sát không chỉ dừng ở tiếp nhận, chuyển đơn và lưu đơn khi có văn bản trả lời, mà phải xem xét nội dung trả lời có đúng quy định, thỏa đáng và bảo đảm quyền lợi chính đáng của người dân hay không. Nếu yêu cầu này được cụ thể hóa thành danh mục kiểm tra (trả lời đủ các nội dung kiến nghị chưa, căn cứ pháp lý đã nêu chưa, thời hạn và đầu mối bước tiếp theo có rõ không), chất lượng trả lời sẽ đo được, thay vì chỉ đo tốc độ chuyển đơn. Tiêu chí và quy trình rà soát cụ thể cho năm 2027 hiện chưa được nêu rõ trong tin gốc.</p>
+</section>
+<section id="muc-3">
+<div class="sec-head"><span class="sec-num">3</span><h2>AI hỗ trợ cán bộ cấp xã: việc được làm, việc không được làm, ai phê duyệt</h2></div>
+<p>Khi kênh tiếp nhận mở rộng và yêu cầu phân loại, theo dõi hạn tăng lên, AI trở thành công cụ hỗ trợ tự nhiên cho cán bộ cấp xã, phường: gợi ý phân loại loại đơn, tóm tắt nội dung, tra cứu căn cứ để đối chiếu, dự thảo văn bản, nhắc hạn và tổng hợp báo cáo.</p>
+<p><strong>Nhu cầu đã đi trước hướng dẫn chính thức.</strong> Trong hai ngày 27 và 28/12/2026, mạng xã hội của cán bộ cơ sở xuất hiện liên tiếp:</p>
+<ul>
+<li>Một infographic liệt kê mười việc công chức tư pháp cấp xã có thể ứng dụng AI ngay.</li>
+<li>Một infographic cảnh báo mười việc không được làm khi dùng AI trong cơ quan Đảng, được nhiều trang cơ sở chia sẻ.</li>
+<li>Một video đặt câu hỏi lãnh đạo phải trả lời: chúng ta dùng AI nào, và ai phê duyệt việc dùng đó.</li>
+</ul>
+<p>Cùng lúc, một tài liệu có tên <em>Bàn làm việc số của cán bộ xã: Ứng dụng Claude 2026–2027</em> được giới thiệu trong một nhóm Facebook, nhưng chưa rõ tác giả, cơ quan ban hành và tính chính thức. Thông tin này <strong>chưa kiểm chứng</strong>, không nên trích như hướng dẫn chuẩn hay chia sẻ lại trong cơ quan khi chưa rõ nguồn gốc. Giá trị của nó chỉ là tín hiệu nhu cầu: cán bộ đang tự tìm cẩm nang, và tài liệu tự phát sẽ lấp khoảng trống, cả hữu ích lẫn rủi ro.</p>
+<p><strong>Ba lớp của một quy chế tối thiểu.</strong></p>
+<ol>
+<li><strong>Danh sách việc được làm theo vị trí việc làm.</strong> Công chức tư pháp, cán bộ Văn phòng hay người giải quyết đơn thư có đầu việc và rủi ro dữ liệu khác nhau. Danh sách chia sẻ trên mạng xã hội thường không kèm căn cứ pháp lý cho từng việc, nên đây là kinh nghiệm tham khảo, chưa phải hướng dẫn chính thức.</li>
+<li><strong>Danh sách việc không được làm.</strong> Dữ liệu nào tuyệt đối không đưa lên công cụ AI công cộng, việc gì phải kiểm tra lại trước khi ban hành. Nội dung chi tiết trong infographic cần đối chiếu văn bản hướng dẫn chính thức trước khi áp dụng như quy định.</li>
+<li><strong>Quản trị.</strong> Công cụ nào được phép dùng cho nhóm việc nào, ai phê duyệt, phạm vi dữ liệu được đưa vào, và ai chịu trách nhiệm khi kết quả sai. Video nêu trên là nội dung giới thiệu khái niệm, chưa phải mô hình cơ quan nhà nước Việt Nam đã áp dụng, nhưng câu hỏi của nó là câu hỏi quyết định.</li>
+</ol>
+<p><strong>Dùng AI tự phát thì không ai chịu trách nhiệm.</strong> Thực tiễn còn phổ biến cảnh mỗi cán bộ một tài khoản, tự chọn công cụ, tự quyết định đưa tài liệu nào lên. Khi đó không ai biết dữ liệu công vụ và dữ liệu cá nhân của người dân đã qua hệ thống nào; khi văn bản sai căn cứ, không rõ khâu kiểm tra thuộc về ai; kinh nghiệm tốt cũng không thành quy trình chung. Một quy chế tối thiểu có thể bắt đầu từ:</p>
+<ul>
+<li>Danh mục công cụ được phép dùng theo nhóm việc.</li>
+<li>Phân loại dữ liệu không được đưa vào công cụ công cộng.</li>
+<li>Ẩn danh thông tin định danh khi thử nghiệm.</li>
+<li>Người phê duyệt cuối cùng.</li>
+<li>Lưu vết câu lệnh, nguồn đối chiếu, bản kiểm tra.</li>
+</ul>
+<p><strong>Nguyên tắc không đổi:</strong> AI chỉ gợi ý và hỗ trợ soạn thảo; mọi căn cứ, số liệu phải được con người đối chiếu nguồn chính thống trước khi trình ký, ban hành; người có thẩm quyền mới là người quyết định và chịu trách nhiệm.</p>
+</section>
+<section id="muc-4">
+<div class="sec-head"><span class="sec-num">4</span><h2>Đo hiệu quả bằng giờ công, hồ sơ và người được phục vụ</h2></div>
+<p>Ranh giới an toàn mới chỉ là điều kiện cần; AI ở cấp cơ sở còn phải chứng minh hiệu quả bằng số đo được, kèm giới hạn của chính số liệu ấy.</p>
+<p><strong>Xã Trường Xuân, Lâm Đồng: đo theo giờ công.</strong> Xã có diện tích 322,46 km², 28.379 người thuộc 6.944 hộ, thí điểm mô hình Trợ lý AI tham mưu dùng ChatGPT, Gemini, Microsoft Copilot và NotebookLM theo quy trình 5 bước, kèm thư viện 15 câu lệnh mẫu theo cấu trúc vai trò, bối cảnh, nhiệm vụ, yêu cầu, định dạng. Nguyên tắc kiểm soát là AI gợi ý, công chức kiểm tra, người có thẩm quyền quyết định; dữ liệu được phân loại ba mức an toàn, trong đó mức cao nhất là tuyệt đối không đưa lên công cụ AI công cộng. Sau 6 tháng thí điểm (tháng 6 đến tháng 11/2026) tại 4 phòng, bộ phận:</p>
+<ul>
+<li>Thời gian dự thảo báo cáo chuyên đề giảm từ 8 xuống 4,5 giờ.</li>
+<li>Thời gian lập kế hoạch triển khai văn bản cấp trên giảm từ 6 xuống 3 giờ.</li>
+<li>Với khoảng 120 văn bản mỗi tháng có AI hỗ trợ và mức tiết kiệm bình quân 2,5 giờ mỗi văn bản, tổng thời gian tiết kiệm ước tính 300 giờ mỗi tháng, tương đương 37,5 ngày công, giảm khoảng 1.500 tờ giấy nháp mỗi tháng.</li>
+<li>Khảo sát nội bộ 46 phiếu ghi 89,1% hài lòng hoặc rất hài lòng, điểm trung bình tăng từ 3,1 lên 4,4 trên 5.</li>
+</ul>
+<p>Cần đọc đúng tính chất các con số này: đây là đánh giá và khảo sát nội bộ do bài báo dẫn lại, <strong>chưa kiểm chứng độc lập</strong>, và ước tính 300 giờ phụ thuộc giả định bình quân 2,5 giờ mỗi văn bản. Dù vậy, cách đo theo loại văn bản, ghi rõ thời gian trước và sau, là hướng đúng. Điểm còn thiếu là kiểm chứng căn cứ pháp lý vẫn làm thủ công, sẽ thành điểm nghẽn khi khối lượng tăng, đúng chỗ một quy trình kiểm chứng có hệ thống cần bổ sung. Năm 2027 xã đề xuất mở rộng mô hình và nghiên cứu kho dữ liệu dùng chung an toàn; đó là đề xuất, chưa phải kết quả.</p>
+<p><strong>Lai Châu: đo theo hồ sơ.</strong> Trợ lý ảo đa ngôn ngữ Việt – Mông được báo cáo đã hỗ trợ trên 5.844 hồ sơ, giảm 50% thời gian xử lý, với 100% người dân hài lòng theo báo cáo của tỉnh; tỉnh cũng báo cáo vận hành 100% thủ tục phi địa giới với 99,39% hồ sơ đúng hạn. Công cụ chạm đúng rào cản ngôn ngữ, vì thủ tục lên môi trường số nhưng người dân không hiểu hướng dẫn thì vẫn khó tiếp cận. Tuy nhiên các tỉ lệ trên là báo cáo của địa phương, <strong>chưa kiểm chứng độc lập</strong>, và cách đo hài lòng, thời gian xử lý cần tìm hiểu thêm. Tỉnh cũng nêu hạn chế: còn 21 bản lõm sóng hoặc sóng yếu, thiết bị cấp xã chưa đáp ứng và thiếu nhân lực chuyên sâu.</p>
+<p><strong>Hai câu chuyện giúp đặt thước đo đúng mẫu số.</strong></p>
+<ul>
+<li><strong>Đà Nẵng, C-Gov.</strong> Ngày 28/12, CMC giới thiệu nền tảng điều hành chính quyền số C-Gov tích hợp tác nhân AI, đang thử nghiệm tại một số xã, phường và hướng tới 29 bài toán chuyển đổi số cấp cơ sở do Bộ Khoa học và Công nghệ ban hành. Tin chưa có số liệu hiệu quả vận hành tại xã, phường; đây là tin giới thiệu doanh nghiệp và giải thưởng, là tín hiệu thị trường chứ không thay số liệu vận hành. Câu hỏi còn mở là chi phí, hạ tầng và mức phù hợp với xã nhỏ, và mảng đơn thư, khiếu nại cần độ sâu pháp lý, kiểm chứng riêng mà nền tảng chung chưa chắc bao phủ.</li>
+<li><strong>Xã Thanh Oai, Hà Nội: đo theo người được phục vụ.</strong> Xã đưa tổ công tác về từng thôn, từng hộ hỗ trợ người cao tuổi mở tài khoản nhận lương hưu, trợ cấp bảo hiểm xã hội theo phương châm "đi từng ngõ, gõ từng nhà, rà từng người". Sau bảy ngày, đã mở thành công 349 trên 539 tài khoản chính chủ, đạt 64,75%. Rào cản lớn nhất vì vậy không phải người dân không muốn dùng dịch vụ số, mà là thiếu người cầm tay chỉ việc tại chỗ. Khoảng một phần ba còn lại, phần lớn khó tiếp cận công nghệ nhất, cần được hỗ trợ tiếp sau đợt cao điểm. Đây là kết quả của một xã, không suy rộng cho mọi địa phương.</li>
+</ul>
+<p><strong>Ba lớp thước đo.</strong> Ghép bốn câu chuyện lại, thước đo hiệu quả cho AI và kênh số ở cấp cơ sở có ba lớp:</p>
+<ol>
+<li><strong>Giờ công:</strong> loại văn bản nào giảm bao nhiêu giờ, trên bao nhiêu văn bản mỗi tháng, như cách Trường Xuân trình bày.</li>
+<li><strong>Hồ sơ:</strong> bao nhiêu hồ sơ, tỉ lệ đúng hạn bao nhiêu, đo bằng phương pháp nào, như số liệu Lai Châu cần làm rõ thêm.</li>
+<li><strong>Người được chạm tới:</strong> bao nhiêu người trong tổng số cần phục vụ đã dùng được dịch vụ, nhất là nhóm yếu thế về ngôn ngữ, tuổi tác, kết nối, như mẫu số 539 tài khoản ở Thanh Oai.</li>
+</ol>
+<p>Xuyên qua cả ba lớp là yêu cầu ghi rõ nguồn số: tự đánh giá nội bộ, báo cáo địa phương hay kiểm chứng độc lập.</p>
+</section>
+<section id="muc-5">
+<div class="sec-head"><span class="sec-num">5</span><h2>Kết luận: một cam kết có thể kiểm tra được</h2></div>
+<p>Thực tiễn cấp xã, phường có thể bắt đầu từ những việc làm được ngay, không cần chờ hệ thống lớn hoàn thiện:</p>
+<ol>
+<li><strong>Mã theo dõi:</strong> mọi đơn, phản ánh đủ điều kiện tiếp nhận đều có mã theo dõi và trạng thái mà người dân tra cứu được hoặc được thông báo.</li>
+<li><strong>Phân loại đầu vào:</strong> phân biệt đúng loại đơn, đúng thẩm quyền, đủ điều kiện, và chuyển đơn kèm hướng dẫn cụ thể.</li>
+<li><strong>AI trong ranh giới:</strong> AI hỗ trợ phân loại, soạn thảo, nhắc hạn trong danh mục việc được làm, dữ liệu được phép và người phê duyệt rõ ràng, với nhật ký lưu vết.</li>
+<li><strong>Đo đúng:</strong> hiệu quả đo bằng tỉ lệ phản hồi đúng hạn, thời gian chờ, giờ công tiết kiệm, người được phục vụ và chất lượng nội dung trả lời, đếm theo ba tầng (lượt tiếp, đơn tiếp nhận, vụ việc đã giải quyết), ghi riêng đơn không đủ điều kiện và đơn không thuộc thẩm quyền.</li>
+</ol>
+<p>Tiếp công dân trực tuyến, hệ thống hai chiều, mã theo dõi hay trợ lý AI, xét cho cùng, không phải câu chuyện phần mềm. Đó là cam kết rằng mỗi lá đơn đều có một địa chỉ trách nhiệm và một đồng hồ thời hạn mà người dân nhìn thấy được, rằng công cụ hỗ trợ không làm mờ trách nhiệm của con người, và rằng mọi con số công bố đều nói rõ cách đo. Nơi nào làm được điều đó trước, nơi đó sẽ bớt dần những lá đơn phải đi tìm đầu mối bằng con đường vòng.</p></section>
+      <ul class="tags" aria-label="Từ khóa"><li>mã theo dõi</li><li>phân loại đơn</li><li>tiếp công dân trực tuyến</li><li>hệ thống hai chiều</li><li>AI</li><li>an toàn dữ liệu</li><li>đo hiệu quả</li><li>đơn thư</li><li>cấp xã</li><li>Pháp Dẫn</li></ul>
+      <section id="nguon" class="sources">
+<h4>Nguồn tham khảo chính</h4>
+<ul>
+<li>Cổng Phổ biến, giáo dục pháp luật tỉnh Lào Cai, giới thiệu quy định mới của Luật Tiếp công dân, cuối tháng 12/2026: <a href="https://pbgdpl.laocai.gov.vn/chinh-sach-phap-luat/mot-so-quy-dinh-moi-cua-luat-tiep-cong-dan-1642928" target="_blank" rel="noopener noreferrer">https://pbgdpl.laocai.gov.vn/chinh-sach-phap-luat/mot-so-quy-dinh-moi-cua-luat-tiep-cong-dan-1642928</a></li>
+<li>Facebook, video hướng dẫn dùng ứng dụng iHanoi, chia sẻ trong hội nhóm ngày 27/12/2026 (chỉ là hướng dẫn sử dụng): <a href="https://www.facebook.com/groups/24443742241935127/permalink/29729540320021933/" target="_blank" rel="noopener noreferrer">https://www.facebook.com/groups/24443742241935127/permalink/29729540320021933/</a></li>
+<li>Cổng thông tin điện tử phường Ba Đình, Hà Nội, thông báo ra mắt mô hình Tiếp công dân trực tuyến, đăng 23/12/2026: <a href="http://badinh.hanoi.gov.vn/tin-tuc-su-kien-noi-bat/phuong-ba-dinh-chuan-bi-ra-mat-mo-hinh-tiep-cong-dan-truc-tuyen-lay-nguoi-dan-lam-trung-tam-lay-hieu-qua-giai-quyet-lam-thuoc-do-2800261223151117932.htm" target="_blank" rel="noopener noreferrer">http://badinh.hanoi.gov.vn/tin-tuc-su-kien-noi-bat/phuong-ba-dinh-chuan-bi-ra-mat-mo-hinh-tiep-cong-dan-truc-tuyen-lay-nguoi-dan-lam-trung-tam-lay-hieu-qua-giai-quyet-lam-thuoc-do-2800261223151117932.htm</a></li>
+<li>Tuổi Trẻ, tin tức sáng 29/12/2026, quy chế tiếp công dân của lãnh đạo UBND TP.HCM: <a href="https://tuoitre.vn/tin-tuc-sang-29-12-tphcm-nhan-rong-11-mo-hinh-cai-cach-hanh-chinh-tieu-bieu-nam-2026-100261228224603308.htm" target="_blank" rel="noopener noreferrer">https://tuoitre.vn/tin-tuc-sang-29-12-tphcm-nhan-rong-11-mo-hinh-cai-cach-hanh-chinh-tieu-bieu-nam-2026-100261228224603308.htm</a></li>
+<li>Báo Chính phủ, 29/12/2026, Quyết định 2616/QĐ-TTg ngày 28/12/2026: <a href="https://baochinhphu.vn/phe-duyet-de-an-thiet-lap-he-thong-thong-tin-hai-chieu-giua-nha-nuoc-va-nguoi-dan-tren-nen-tang-so-102261229002211106.htm" target="_blank" rel="noopener noreferrer">https://baochinhphu.vn/phe-duyet-de-an-thiet-lap-he-thong-thong-tin-hai-chieu-giua-nha-nuoc-va-nguoi-dan-tren-nen-tang-so-102261229002211106.htm</a></li>
+<li>Facebook, bài đăng giới thiệu Quyết định 2616/QĐ-TTg và bình luận, 29/12/2026: <a href="https://www.facebook.com/nghiatinhnuoc/posts/pfbid0Ujgp4r78VTk65fWCLr1qUXHxhpN7VV83CBuZd1So2ZRHPozAJrgnbu13FGmQQRiYl" target="_blank" rel="noopener noreferrer">https://www.facebook.com/nghiatinhnuoc/posts/pfbid0Ujgp4r78VTk65fWCLr1qUXHxhpN7VV83CBuZd1So2ZRHPozAJrgnbu13FGmQQRiYl</a></li>
+<li>Báo Lai Châu điện tử, 28/12/2026, giải quyết đơn thư ngay từ cơ sở tại xã Pu Sam Cáp: <a href="https://baolaichau.vn/phap-luat/giai-quyet-don-thu-ngay-tu-co-so-1227287" target="_blank" rel="noopener noreferrer">https://baolaichau.vn/phap-luat/giai-quyet-don-thu-ngay-tu-co-so-1227287</a></li>
+<li>Báo và phát thanh, truyền hình Vĩnh Long, 28/12/2026, tổng kết Thanh tra tỉnh năm 2026: <a href="https://baovinhlong.com.vn/thoi-su/202612/xay-dung-nganh-thanh-tra-trong-sach-vung-manh-chuyen-nghiep-hien-dai-f4a716b/" target="_blank" rel="noopener noreferrer">https://baovinhlong.com.vn/thoi-su/202612/xay-dung-nganh-thanh-tra-trong-sach-vung-manh-chuyen-nghiep-hien-dai-f4a716b/</a></li>
+<li>Báo Thanh tra, 25/12/2026, Bộ Nội vụ tiếp nhận, xử lý hơn 4.000 đơn thư trong năm 2026 (dẫn báo cáo của Bộ): <a href="https://thanhtra.com.vn/tiep-cong-dan-694F0F687/bo-noi-vu-tiep-nhan-xu-ly-hon-4000-don-thu-trong-nam-2026-45d335838.html" target="_blank" rel="noopener noreferrer">https://thanhtra.com.vn/tiep-cong-dan-694F0F687/bo-noi-vu-tiep-nhan-xu-ly-hon-4000-don-thu-trong-nam-2026-45d335838.html</a></li>
+<li>Cổng thông tin điện tử tỉnh Điện Biên, 29/12/2026, tổng kết Thanh tra tỉnh năm 2026: <a href="https://dienbien.gov.vn/vi/bai-viet/vpub---thanh-tra-tinh-dien-bien-don-nhan-huan-chuong-lao-dong-hang-ba-trien-khai-nhiem-vu-nam-2027" target="_blank" rel="noopener noreferrer">https://dienbien.gov.vn/vi/bai-viet/vpub---thanh-tra-tinh-dien-bien-don-nhan-huan-chuong-lao-dong-hang-ba-trien-khai-nhiem-vu-nam-2027</a></li>
+<li>Trang đại biểu nhân dân tỉnh Nghệ An, 28/12/2026, phiên họp thường kỳ tháng 12/2026 của Thường trực HĐND tỉnh: <a href="https://dbndnghean.vn/chu-tich-hdnd-tinh-hoang-nghia-hieu--xay-dung-kpi-danh-gia-hoat-dong-cua-dai-bieu-hdnd-tinh-trong-nam-2027-20848.htm" target="_blank" rel="noopener noreferrer">https://dbndnghean.vn/chu-tich-hdnd-tinh-hoang-nghia-hieu--xay-dung-kpi-danh-gia-hoat-dong-cua-dai-bieu-hdnd-tinh-trong-nam-2027-20848.htm</a></li>
+<li>Facebook, infographic mười việc công chức tư pháp cấp xã ứng dụng AI, 28/12/2026 (chưa đối chiếu hướng dẫn chính thức): <a href="https://www.facebook.com/phungthuy21/posts/pfbid02veR8Z6ijaxuXckNDraYoeBb5oybyZHZr6njdP9bNzZ4ML5tNpmHDhpcHaTicqDt6l" target="_blank" rel="noopener noreferrer">https://www.facebook.com/phungthuy21/posts/pfbid02veR8Z6ijaxuXckNDraYoeBb5oybyZHZr6njdP9bNzZ4ML5tNpmHDhpcHaTicqDt6l</a></li>
+<li>Facebook, trang Đảng ủy một xã, infographic mười việc không được làm khi dùng AI, 27/12/2026 (chưa đối chiếu hướng dẫn chính thức): <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0VXfTMha3f3okxxUF6jvkCtLpro2ioqpNuXNicXDUERdJ5DnYrizWnPK2RuSjS8ZBl&amp;id=61578702175435" target="_blank" rel="noopener noreferrer">https://www.facebook.com/permalink.php?story_fbid=pfbid0VXfTMha3f3okxxUF6jvkCtLpro2ioqpNuXNicXDUERdJ5DnYrizWnPK2RuSjS8ZBl&amp;id=61578702175435</a></li>
+<li>Facebook, video quản trị AI, 28/12/2026 (nội dung giới thiệu khái niệm): <a href="https://www.facebook.com/reel/1726925935631194/" target="_blank" rel="noopener noreferrer">https://www.facebook.com/reel/1726925935631194/</a></li>
+<li>Facebook nhóm, bài giới thiệu tài liệu "Bàn làm việc số của cán bộ xã", 28/12/2026 (chưa kiểm chứng tính chính thức): <a href="https://www.facebook.com/groups/1263223195469814/permalink/1691458579312938/" target="_blank" rel="noopener noreferrer">https://www.facebook.com/groups/1263223195469814/permalink/1691458579312938/</a></li>
+<li>Báo Kinh tế Môi trường, 27/12/2026, xã Trường Xuân ứng dụng AI: <a href="https://kinhtemoitruong.vn/truong-xuan-ung-dung-tri-tue-nhan-tao-nang-cao-hieu-qua-hoat-dong-cua-chinh-quyen-co-so-120841.html" target="_blank" rel="noopener noreferrer">https://kinhtemoitruong.vn/truong-xuan-ung-dung-tri-tue-nhan-tao-nang-cao-hieu-qua-hoat-dong-cua-chinh-quyen-co-so-120841.html</a></li>
+<li>Báo Lai Châu điện tử, 28/12/2026, tổng kết Nghị quyết 57-NQ/TW và trợ lý ảo Việt – Mông: <a href="https://baolaichau.vn/chinh-tri/siet-chat-ky-luat-thuc-thi-nghi-quyet-so-571-nqtw-theo-phuong-cham-6-ro-1214185" target="_blank" rel="noopener noreferrer">https://baolaichau.vn/chinh-tri/siet-chat-ky-luat-thuc-thi-nghi-quyet-so-571-nqtw-theo-phuong-cham-6-ro-1214185</a></li>
+<li>Tài chính Công nghệ, 28/12/2026, nền tảng C-Gov của CMC tại Đà Nẵng: <a href="https://taichinhcongnghe.vn/bai-viet/cmc-khang-dinh-nang-luc-lam-chu-cong-nghe-make-in-vietnam-don-nhan-2-giai-dong-va-2-san-pham-top-10-nam-2026-c928b6" target="_blank" rel="noopener noreferrer">https://taichinhcongnghe.vn/bai-viet/cmc-khang-dinh-nang-luc-lam-chu-cong-nghe-make-in-vietnam-don-nhan-2-giai-dong-va-2-san-pham-top-10-nam-2026-c928b6</a></li>
+<li>Tạp chí Kinh tế Tài chính, mục An sinh, đêm 27–28/12/2026, xã Thanh Oai hỗ trợ mở tài khoản lương hưu: <a href="https://ansinh.tapchikinhtetaichinh.vn/xoa-khoang-cach-giua-chinh-sach-an-sinh-va-nguoi-dan-176581.html" target="_blank" rel="noopener noreferrer">https://ansinh.tapchikinhtetaichinh.vn/xoa-khoang-cach-giua-chinh-sach-an-sinh-va-nguoi-dan-176581.html</a></li>
+</ul>
+        <footer><p><em>Pháp Dẫn (LegalFlow) — hỗ trợ công tác tiếp nhận và xử lý đơn thư.</em></p></footer>
+      </section>
+    </main>
+    <!-- khung:chan -->
+<div class="pd-khung">
+<footer class="site-foot">
+<div class="wrap site-foot__in">
+<div>
+<p class="site-foot__brand">Pháp Dẫn (LegalFlow)</p>
+<p class="site-foot__tag">Đúng luồng - Vững luật - Thấu tình</p>
+</div>
+<nav aria-label="Liên kết cuối trang">
+<a href="/">Trang chủ</a>
+<a href="/#chuc-nang">Chức năng</a>
+<a href="/minh-bach.html">Minh bạch</a>
+<a href="/bai-viet/">Bài viết</a>
+<a href="/sau-cau-hoi-truoc-khi-ky.html">Sáu câu hỏi trước khi ký</a>
+<a href="/don-thu-theo-linh-vuc.html">Đơn thư theo lĩnh vực</a>
+<a href="/chinh-sach-du-lieu.html">Chính sách dữ liệu</a>
+<a href="/lien-he.html">Liên hệ</a>
+</nav>
+<p class="site-foot__legal">© 2026 Pháp Dẫn (LegalFlow). Dự án đang thử nghiệm.</p>
+</div>
+</footer>
+</div>
+<script>
+(function(){var m=document.querySelector('.pd-khung .mnav');if(!m)return;
+m.addEventListener('click',function(e){if(e.target.closest('nav a'))m.open=false;});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus();}});})();
+</script>
+<!-- /khung:chan -->
+  </body>
+</html>
